@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Savoria | Exquisite Dining Experience</title>
+    <meta name="description" content="Savoria offers an unforgettable culinary journey with a menu crafted from the freshest local ingredients. Reserve your table today!">
+    <meta name="keywords" content="restaurant, fine dining, local food, gourmet, Savoria">
+
+    <meta property="og:title" content="Savoria | Exquisite Dining Experience">
+    <meta property="og:description" content="Discover a world of flavor at Savoria. Modern cuisine in an elegant atmosphere.">
+    <meta property="og:image" content="assets/images/og-image.jpg"> <meta property="og:url" content="https://your-website-url.com">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" href="assets/images/favicon.ico" sizes="any">
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="#">Savoria</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#testimonials">Reviews</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                     <div class="theme-switch-wrapper ms-lg-3">
+                        <label class="theme-switch" for="theme-toggle">
+                            <input type="checkbox" id="theme-toggle" />
+                            <div class="slider round">
+                                <i class="fas fa-sun sun-icon"></i>
+                                <i class="fas fa-moon moon-icon"></i>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section d-flex align-items-center text-center">
+            <div class="container">
+                <h1 class="hero-title">Savoria</h1>
+                <p class="hero-tagline">Where Every Bite Tells a Story</p>
+                <div class="mt-4">
+                    <a href="#contact" class="btn btn-primary btn-lg me-2">Reserve a Table</a>
+                    <a href="#menu" class="btn btn-outline-light btn-lg">View Menu</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="py-5">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <h2 class="section-title">Our Story</h2>
+                        <p>Founded in 2020, Savoria was born from a passion for authentic flavors and timeless culinary techniques. Our founder, Chef Elara Vance, traveled the world to gather inspiration, bringing back not just recipes, but stories. We believe that food is a universal language, and our mission is to create a dialogue between fresh, locally-sourced ingredients and our guests.</p>
+                        <p>At Savoria, every dish is a work of art, crafted with precision and love. We are more than just a restaurant; we are a destination for those who appreciate the finer things in life.</p>
+                    </div>
+                    <div class="col-lg-6 mt-4 mt-lg-0">
+                        <img src="https://picsum.photos/id/1060/600/400" alt="Interior of the Savoria restaurant" class="img-fluid rounded shadow">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="section-title text-center mb-5">Signature Dishes</h2>
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card menu-card h-100">
+                            <img src="https://picsum.photos/id/24/400/250" class="card-img-top" alt="Seared Scallops">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Seared Scallops</h5>
+                                <p class="card-text">With saffron risotto, asparagus, and a lemon-butter reduction.</p>
+                                <p class="card-price mt-auto">$28</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card menu-card h-100" id="special-item">
+                             <div class="special-badge">Today's Special!</div>
+                            <img src="https://picsum.photos/id/431/400/250" class="card-img-top" alt="Ribeye Steak">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Wagyu Ribeye Steak</h5>
+                                <p class="card-text">12oz A5 Wagyu served with truffle mashed potatoes and grilled broccolini.</p>
+                                <p class="card-price mt-auto">$75</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card menu-card h-100">
+                            <img src="https://picsum.photos/id/30/400/250" class="card-img-top" alt="Lobster Pasta">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Lobster Pasta</h5>
+                                <p class="card-text">Handmade tagliatelle with fresh lobster in a spicy tomato and garlic sauce.</p>
+                                <p class="card-price mt-auto">$32</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card menu-card h-100">
+                            <img src="https://picsum.photos/id/211/400/250" class="card-img-top" alt="Mushroom Risotto">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Wild Mushroom Risotto</h5>
+                                <p class="card-text">Creamy Arborio rice with a medley of wild mushrooms and parmesan cheese.</p>
+                                <p class="card-price mt-auto">$24</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card menu-card h-100">
+                            <img src="https://picsum.photos/id/1080/400/250" class="card-img-top" alt="Chocolate Lava Cake">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Chocolate Lava Cake</h5>
+                                <p class="card-text">Molten chocolate cake served with vanilla bean ice cream and a raspberry coulis.</p>
+                                <p class="card-price mt-auto">$14</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card menu-card h-100">
+                            <img src="https://picsum.photos/id/326/400/250" class="card-img-top" alt="Burrata Salad">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Heirloom Burrata Salad</h5>
+                                <p class="card-text">Fresh burrata, heirloom tomatoes, basil, and a balsamic glaze.</p>
+                                <p class="card-price mt-auto">$18</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="py-5">
+            <div class="container">
+                <h2 class="section-title text-center mb-5">Our Gallery</h2>
+                <div class="row g-3">
+                    <div class="col-lg-4 col-md-6 col-sm-6">
+                        <a href="https://picsum.photos/id/102/1200/800" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                            <img src="https://picsum.photos/id/102/400/300" alt="A delicious looking dish" class="img-fluid gallery-img">
+                        </a>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-6">
+                        <a href="https://picsum.photos/id/202/1200/800" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                            <img src="https://picsum.photos/id/202/400/300" alt="Elegant restaurant dining area" class="img-fluid gallery-img">
+                        </a>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-6">
+                         <a href="https://picsum.photos/id/342/1200/800" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                            <img src="https://picsum.photos/id/342/400/300" alt="Chef preparing food" class="img-fluid gallery-img">
+                        </a>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-6">
+                        <a href="https://picsum.photos/id/453/1200/800" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                           <img src="https://picsum.photos/id/453/400/300" alt="A glass of wine" class="img-fluid gallery-img">
+                       </a>
+                   </div>
+                   <div class="col-lg-4 col-md-6 col-sm-6">
+                       <a href="https://picsum.photos/id/494/1200/800" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                           <img src="https://picsum.photos/id/494/400/300" alt="A gourmet dessert" class="img-fluid gallery-img">
+                       </a>
+                   </div>
+                   <div class="col-lg-4 col-md-6 col-sm-6">
+                       <a href="https://picsum.photos/id/659/1200/800" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                           <img src="https://picsum.photos/id/659/400/300" alt="Restaurant exterior at night" class="img-fluid gallery-img">
+                       </a>
+                   </div>
+                </div>
+            </div>
+        </section>
+        
+        <div class="modal fade" id="galleryModal" tabindex="-1" aria-labelledby="galleryModalLabel" aria-hidden="true">
+          <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+              <div class="modal-header">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <img src="" id="modalImage" class="img-fluid" alt="Gallery Image">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section id="testimonials" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="section-title text-center mb-5">What Our Guests Say</h2>
+                <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner text-center">
+                        <div class="carousel-item active">
+                            <p class="testimonial-text">"An absolute gem! The food was divine, the service was impeccable, and the atmosphere was perfect. The Seared Scallops are a must-try. We will be back!"</p>
+                            <h5 class="testimonial-author">- Jessica M.</h5>
+                        </div>
+                        <div class="carousel-item">
+                            <p class="testimonial-text">"I celebrated my anniversary at Savoria, and it was an unforgettable experience. Every dish was a pleasant surprise. Truly a 5-star dining experience."</p>
+                            <h5 class="testimonial-author">- David Chen</h5>
+                        </div>
+                        <div class="carousel-item">
+                            <p class="testimonial-text">"From the moment we walked in, we were treated like royalty. The staff is knowledgeable and passionate about food. The best restaurant in town, hands down."</p>
+                            <h5 class="testimonial-author">- Sarah L.</h5>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-5">
+            <div class="container">
+                <h2 class="section-title text-center mb-5">Contact & Reservations</h2>
+                <div class="row">
+                    <div class="col-lg-6 mb-4 mb-lg-0">
+                        <form id="contactForm" novalidate>
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Full Name</label>
+                                <input type="text" class="form-control" id="name" placeholder="John Doe" required minlength="2">
+                                <div class="invalid-feedback">Please enter your full name.</div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email Address</label>
+                                <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+                                <div class="invalid-feedback">Please enter a valid email address.</div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message / Reservation Request</label>
+                                <textarea class="form-control" id="message" rows="4" placeholder="Include date, time, and number of guests..." required minlength="10"></textarea>
+                                 <div class="invalid-feedback">Message must be at least 10 characters long.</div>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                            <div id="form-feedback" class="mt-3"></div>
+                        </form>
+                    </div>
+                    <div class="col-lg-6">
+                        <h4>Our Location</h4>
+                        <p><i class="fas fa-map-marker-alt me-2"></i>123 Culinary Lane, Foodie City, FS 54321</p>
+                        <p><i class="fas fa-phone me-2"></i>(555) 123-4567</p>
+                        <p><i class="fas fa-envelope me-2"></i>reservations@savoria.com</p>
+                        <div class="map-responsive">
+                           <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.086318585472!2d-122.4218334846813!3d37.78586397975736!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809f6b9c9dd1%3A0x44621c1f7f6a7d2c!2sSan%20Francisco%20City%20Hall!5e0!3m2!1sen!2sus!4v1616009363198!5m2!1sen!2sus" width="600" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <footer class="py-4">
+        <div class="container text-center">
+            <div class="social-icons mb-3">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+            <div class="opening-hours mb-2">
+                <p class="mb-1"><strong>Opening Hours:</strong></p>
+                <p>Mon - Thu: 5pm - 10pm | Fri - Sun: 4pm - 11pm</p>
+            </div>
+            <p class="copyright">&copy; 2025 Savoria. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
